@@ -1,0 +1,44 @@
+#blogDropdown {
+  display: block;
+  margin: auto;
+
+  width: 300px;
+  height: 37px;
+  padding: 0 5px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+#postsContainer {
+  border: black 1px solid;
+  width: 80%;
+  margin: 20px auto;
+  min-height: 100px;
+}
+
+.post {
+  border: 1px solid rgb(191, 182, 182);
+  margin: 5px;
+}
+
+.comments {
+  border: 1px solid rgb(191, 182, 182);
+  padding: 3px;
+  margin: 0 auto 5px;
+  width: 80%;
+  background-color: rgb(238, 235, 235);
+  color: grey;
+}
+
+.comment-title {
+  color: rgb(147, 147, 216);
+}
+
+a {
+  text-decoration: none;
+  color: blue;
+  font-size: 20px;
+  position: fixed;
+  top: 10px;
+  left: 10px;
+}

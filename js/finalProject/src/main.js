@@ -15,7 +15,7 @@ async function fetchBlogs() {
     console.error(error);
   }
 
-  // console.log(blogs);
+  console.log(blogs);
   dropdown.innerHTML = 
   '';
   const hiddenOption = document.createElement('option');
